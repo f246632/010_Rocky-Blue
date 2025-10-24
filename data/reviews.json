@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.9/5",
+  "total_reviews": "50+",
+  "reviews": [
+    {
+      "author": "Local Berlin Visitor",
+      "rating": 5,
+      "text": "A charming little shop, calm and reasonably priced. The homemade cakes and lemonade are very tasty - especially the lemon-thyme lemonade!",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 5,
+      "text": "Great cappuccino and excellent service. The cafe has a cozy atmosphere perfect for working or relaxing. Their quiche and salads are delicious!",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Foodie",
+      "rating": 5,
+      "text": "Tasty bagels and berliner! The WiFi is free and the vegetarian selection is impressive. Prices are very reasonable - €1-10 per person.",
+      "date": "2024"
+    }
+  ]
+}

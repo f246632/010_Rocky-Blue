@@ -1,0 +1,92 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Drinks",
+      "items": [
+        {
+          "name": "Cappuccino",
+          "description": "Handcrafted Italian-style cappuccino",
+          "price": "€3.50"
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth and creamy latte",
+          "price": "€3.80"
+        },
+        {
+          "name": "Espresso",
+          "description": "Rich and bold espresso shot",
+          "price": "€2.50"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Various premium teas",
+          "price": "€2.80"
+        },
+        {
+          "name": "Lemon-Thyme Lemonade",
+          "description": "Homemade fresh lemonade with thyme",
+          "price": "€4.50",
+          "special": true
+        }
+      ]
+    },
+    {
+      "name": "Food",
+      "items": [
+        {
+          "name": "Quiche of the Day",
+          "description": "Freshly baked quiche with side salad",
+          "price": "€7.50"
+        },
+        {
+          "name": "Fresh Salads",
+          "description": "Seasonal salad bowls",
+          "price": "€6.50"
+        },
+        {
+          "name": "Artisan Bagels",
+          "description": "Homemade bagels with various toppings",
+          "price": "€5.50"
+        },
+        {
+          "name": "Filet Américain",
+          "description": "Belgian-style raw beef spread",
+          "price": "€6.00"
+        },
+        {
+          "name": "Sandwiches",
+          "description": "Fresh daily sandwiches",
+          "price": "€5.00"
+        }
+      ]
+    },
+    {
+      "name": "Pastries & Desserts",
+      "items": [
+        {
+          "name": "Homemade Cakes",
+          "description": "Daily selection of house-made cakes",
+          "price": "€4.50",
+          "special": true
+        },
+        {
+          "name": "Berliner",
+          "description": "Traditional German filled doughnuts",
+          "price": "€3.00"
+        },
+        {
+          "name": "Fresh Pastries",
+          "description": "Daily baked pastries",
+          "price": "€3.50"
+        }
+      ]
+    }
+  ],
+  "features": [
+    "Large vegetarian selection",
+    "Free WiFi",
+    "Homemade specialties",
+    "Fresh daily baking"
+  ]
+}
